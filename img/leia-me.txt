@@ -1,0 +1,36 @@
+PASTA DE IMAGENS — Cajuína Dona Júlia
+=======================================
+
+Coloque aqui as fotos reais do site. Os placeholders decorativos
+do HTML desaparecem assim que você trocar o conteúdo das tags
+<div class="media-placeholder"> por <img src="img/...">.
+
+Nomes sugeridos (já referenciados no index.html):
+
+SEÇÃO MARCA
+  - marca-principal.jpg   (foto vertical da garrafa ou do produto em destaque)
+
+SEÇÃO HISTÓRIA
+  - dona-julia.jpg        (retrato da Dona Júlia)
+  - familia-criadores.jpg (foto da família / sucessores)
+
+SEÇÃO PRODUTOS
+  - produto-tradicional-500.jpg
+  - produto-tradicional-1l.jpg
+  - produto-premium.jpg
+  - produto-mini.jpg
+
+SEÇÃO GALERIA (mínimo 8)
+  - galeria-01.jpg  (cajueiros ao amanhecer)
+  - galeria-02.jpg  (colheita)
+  - galeria-03.jpg  (tachos de cobre)
+  - galeria-04.jpg  (envase manual)
+  - galeria-05.jpg  (rotulagem)
+  - galeria-06.jpg  (a casa / fachada)
+  - galeria-07.jpg  (família reunida)
+  - galeria-08.jpg  (bebida servida gelada)
+
+DICAS
+- Prefira JPG para fotos (peso menor) e PNG/SVG para logos.
+- Tamanho ideal: entre 1200px e 1800px no lado maior.
+- Otimize antes de publicar (ex: tinypng.com) para o site carregar rápido.

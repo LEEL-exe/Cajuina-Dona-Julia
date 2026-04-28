@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- ===== Metadados básicos ===== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2A1608" />
+  <meta name="description"
+    content="Cajuína Dona Júlia — cajuína artesanal do Piauí, feita com tradição, cuidado e o sabor genuíno do caju nordestino." />
+
+  <!-- ===== Open Graph (compartilhamento em redes sociais) ===== -->
+  <meta property="og:title" content="Cajuína Dona Júlia — Tradição do Piauí em cada garrafa" />
+  <meta property="og:description"
+    content="Cajuína artesanal, cristalina e genuinamente piauiense. Feita com tempo, cuidado e o sol do Nordeste." />
+  <meta property="og:type" content="website" />
+
+  <title>Cajuína Dona Júlia — Tradição do Piauí em cada garrafa</title>
+
+  <!-- ===== Favicon (caju estilizado em SVG inline) ===== -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='38' r='20' fill='%23E9A824'/%3E%3Cpath d='M32 18 C 24 18, 20 10, 32 10 C 44 10, 40 18, 32 18 Z' fill='%23E35B1F'/%3E%3C/svg%3E" />
+
+  <!-- ===== Fontes Google (Fraunces para títulos, Inter para textos, Caveat para acentos manuscritos) ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,800;1,9..144,400&family=Inter:wght@300;400;500;600;700&family=Caveat:wght@500;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- ===== CSS principal ===== -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       MENU FIXO DE NAVEGAÇÃO
+       Observação: fica transparente no topo e ganha fundo ao rolar.
+       ============================================================ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo / nome da marca -->
+      <a href="#inicio" class="nav-logo" aria-label="Cajuína Dona Júlia — página inicial">
+        <svg class="nav-logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="38" r="20" fill="currentColor" opacity="0.9" />
+          <path d="M32 18 C 24 18, 20 10, 32 10 C 44 10, 40 18, 32 18 Z" fill="#E35B1F" />
+        </svg>
+        <span class="nav-logo-text">
+          <span class="nav-logo-name">Cajuína</span>
+          <span class="nav-logo-sub">Dona Júlia</span>
+        </span>
+      </a>
+
+      <!-- Botão do menu mobile (hambúrguer) -->
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Itens do menu -->
+      <nav class="nav-menu" id="navMenu" aria-label="Menu principal">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#marca">A Marca</a></li>
+          <li><a href="#historia">História</a></li>
+          <li><a href="#cultura">Cultura</a></li>
+          <li><a href="#producao">Produção</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#contato" class="nav-cta">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         1) HERO — Primeira impressão, com grande impacto visual
+         ============================================================ -->
+    <section id="inicio" class="hero">
+      <!-- Camadas decorativas de fundo (folhas, brilho, textura) -->
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-glow"></div>
+        <svg class="hero-leaf hero-leaf--1" viewBox="0 0 200 200">
+          <path d="M100 20 C 160 60, 180 140, 100 180 C 20 140, 40 60, 100 20 Z" fill="currentColor" opacity="0.15" />
+          <path d="M100 30 L100 170" stroke="currentColor" stroke-width="1.5" opacity="0.25" />
+        </svg>
+        <svg class="hero-leaf hero-leaf--2" viewBox="0 0 200 200">
+          <path d="M100 20 C 160 60, 180 140, 100 180 C 20 140, 40 60, 100 20 Z" fill="currentColor" opacity="0.12" />
+          <path d="M100 30 L100 170" stroke="currentColor" stroke-width="1.5" opacity="0.2" />
+        </svg>
+        <svg class="hero-leaf hero-leaf--3" viewBox="0 0 200 200">
+          <path d="M100 20 C 160 60, 180 140, 100 180 C 20 140, 40 60, 100 20 Z" fill="currentColor" opacity="0.08" />
+        </svg>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-overline">Tradição do Piauí · desde 1978</p>
+        <h1 class="hero-title">
+          A alma do caju<br />
+          <em>em cada garrafa.</em>
+        </h1>
+        <p class="hero-subtitle">
+          Feita com tempo, cuidado e o sol do Nordeste.<br />
+          Cajuína artesanal, cristalina e genuinamente piauiense.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#historia" class="btn btn-primary">Conheça nossa história</a>
+          <a href="#produtos" class="btn btn-ghost">Veja nossos produtos</a>
+        </div>
+
+        <!-- Assinatura manuscrita da Dona Júlia -->
+        <p class="hero-signature">— com amor, Dona Júlia</p>
+      </div>
+
+      <!-- Indicador de rolagem -->
+      <a href="#marca" class="hero-scroll" aria-label="Rolar para a próxima seção">
+        <span>role para conhecer</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 4 V 20 M5 13 L 12 20 L 19 13" fill="none" stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </a>
+    </section>
+
+
+    <!-- ============================================================
+         2) APRESENTAÇÃO DA MARCA
+         ============================================================ -->
+    <section id="marca" class="section brand">
+      <div class="container brand-grid">
+        <div class="brand-media reveal">
+          <!-- Substitua por uma foto real: img/marca-principal.jpg -->
+          <div class="media-frame media-frame--tall">
+            <div class="media-placeholder">
+              <svg viewBox="0 0 120 180" aria-hidden="true">
+                <!-- Silhueta elegante de garrafa -->
+                <path d="M50 10 h20 v30 c0 10 15 20 15 40 v90 c0 5 -5 10 -10 10 h-30 c-5 0 -10 -5 -10 -10 v-90 c0 -20 15 -30 15 -40 z"
+                  fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M40 100 h40" stroke="currentColor" stroke-width="1" />
+                <text x="60" y="130" text-anchor="middle" font-family="Fraunces, serif" font-size="10"
+                  fill="currentColor">CAJUÍNA</text>
+              </svg>
+              <p class="media-placeholder-label">img/marca-principal.jpg</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="brand-text reveal">
+          <p class="eyebrow">A Marca</p>
+          <h2 class="section-title">Uma marca nascida<br /> da tradição.</h2>
+          <p class="lead">
+            Cajuína Dona Júlia é a celebração de uma receita que atravessa gerações. Cada garrafa carrega o
+            gesto paciente de quem aprendeu com a mãe, a avó e com a terra.
+          </p>
+          <p>
+            Produzimos no interior do Piauí, com cajus colhidos ainda firmes do sol da tarde. Nossa cajuína
+            é clarificada no tempo certo, sem pressa, sem atalhos — do jeito que a tradição pede.
+          </p>
+
+          <ul class="brand-pillars">
+            <li>
+              <span class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 2 L14 9 L21 9 L15 14 L17 21 L12 17 L7 21 L9 14 L3 9 L10 9 Z" fill="currentColor" />
+                </svg>
+              </span>
+              <div>
+                <h3>Receita original</h3>
+                <p>A mesma fórmula de Dona Júlia, preservada há mais de quatro décadas.</p>
+              </div>
+            </li>
+            <li>
+              <span class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 3 C 7 3, 4 7, 4 12 C 4 17, 7 21, 12 21 C 17 21, 20 17, 20 12 C 20 7, 17 3, 12 3 Z M12 7 L12 13 L16 15"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </span>
+              <div>
+                <h3>Feita com tempo</h3>
+                <p>Clarificação artesanal e envase manual, garrafa a garrafa.</p>
+              </div>
+            </li>
+            <li>
+              <span class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 21 C 5 15, 2 11, 2 7 C 2 4, 4 2, 7 2 C 9 2, 11 3, 12 5 C 13 3, 15 2, 17 2 C 20 2, 22 4, 22 7 C 22 11, 19 15, 12 21 Z"
+                    fill="currentColor" />
+                </svg>
+              </span>
+              <div>
+                <h3>Orgulho piauiense</h3>
+                <p>Do cajueiro à sua mesa, o Nordeste em cada gole.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         3) HISTÓRIA DA EMPRESA E DOS CRIADORES
+         ============================================================ -->
+    <section id="historia" class="section history">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Nossa História</p>
+          <h2 class="section-title section-title--light">A história de Dona Júlia.</h2>
+          <p class="section-intro">
+            Uma saga de família, fogão de lenha e cajueiros antigos no quintal.
+          </p>
+        </header>
+
+        <!-- Narrativa em dois blocos (imagem + texto alternados) -->
+        <div class="history-block reveal">
+          <div class="history-media">
+            <!-- Substitua por foto real: img/dona-julia.jpg -->
+            <div class="media-frame">
+              <div class="media-placeholder media-placeholder--dark">
+                <svg viewBox="0 0 120 120" aria-hidden="true">
+                  <circle cx="60" cy="50" r="22" fill="none" stroke="currentColor" stroke-width="2" />
+                  <path d="M25 110 C 30 85, 90 85, 95 110" fill="none" stroke="currentColor" stroke-width="2" />
+                </svg>
+                <p class="media-placeholder-label">img/dona-julia.jpg</p>
+              </div>
+            </div>
+          </div>
+          <div class="history-text">
+            <h3>Do fogão de lenha para o mundo.</h3>
+            <p>
+              Em 1978, numa casa simples no interior do Piauí, Dona Júlia começou a fazer cajuína para
+              matar a sede da família e dos vizinhos que paravam no portão. O cheiro doce da calda e o
+              brilho cristalino da bebida se tornaram lembrança comum de toda a vizinhança.
+            </p>
+            <p>
+              O que era costume virou ofício. A cozinha pequena ganhou tachos maiores, os filhos se
+              tornaram aprendizes e, com o tempo, a cajuína de Dona Júlia atravessou estradas
+              poeirentas, chegou às feiras e se instalou em mesas de festa por todo o estado.
+            </p>
+          </div>
+        </div>
+
+        <div class="history-block history-block--reverse reveal">
+          <div class="history-media">
+            <!-- Substitua por foto real: img/familia-criadores.jpg -->
+            <div class="media-frame">
+              <div class="media-placeholder media-placeholder--dark">
+                <svg viewBox="0 0 160 120" aria-hidden="true">
+                  <circle cx="50" cy="45" r="15" fill="none" stroke="currentColor" stroke-width="2" />
+                  <circle cx="110" cy="45" r="15" fill="none" stroke="currentColor" stroke-width="2" />
+                  <circle cx="80" cy="55" r="10" fill="none" stroke="currentColor" stroke-width="2" />
+                  <path d="M25 110 C 30 80, 135 80, 140 110" fill="none" stroke="currentColor" stroke-width="2" />
+                </svg>
+                <p class="media-placeholder-label">img/familia-criadores.jpg</p>
+              </div>
+            </div>
+          </div>
+          <div class="history-text">
+            <h3>Uma família que segue a receita.</h3>
+            <p>
+              Hoje, são os filhos e netos de Dona Júlia que conduzem a produção — guardando a mesma
+              medida, o mesmo ponto e o mesmo cuidado. Nada mudou no essencial: o respeito ao fruto, a
+              pressa curta e a generosidade de quem faz bebida pensando em quem vai beber.
+            </p>
+            <p>
+              A marca cresceu, mas a cozinha continua de porta aberta. É assim que se guarda uma
+              tradição — oferecendo um copo a cada visita.
+            </p>
+          </div>
+        </div>
+
+        <!-- Linha do tempo visual -->
+        <div class="timeline reveal" aria-label="Linha do tempo da marca">
+          <div class="timeline-item">
+            <span class="timeline-year">1978</span>
+            <p>Dona Júlia faz a primeira cajuína para vender na feira de sua cidade.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-year">1995</span>
+            <p>A produção se estrutura. A família inteira se envolve no ofício.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-year">2010</span>
+            <p>Inauguração da casa de produção. Chegamos a todo o Piauí.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-year">Hoje</span>
+            <p>Levamos o sabor do Piauí para o Brasil — sem abrir mão do artesanal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         4) IMPORTÂNCIA CULTURAL DA CAJUÍNA
+         ============================================================ -->
+    <section id="cultura" class="section culture">
+      <div class="container culture-grid">
+        <div class="culture-text reveal">
+          <p class="eyebrow">Patrimônio</p>
+          <h2 class="section-title">Cajuína: mais que uma bebida,<br /><em>um símbolo.</em></h2>
+          <p class="lead">
+            No Piauí, oferecer cajuína é gesto de hospitalidade. É a bebida da visita, do almoço de
+            domingo, do reencontro. Clara, doce, servida gelada — e sempre presente.
+          </p>
+          <p>
+            Em 2014, o modo artesanal de fazer cajuína foi reconhecido como <strong>Patrimônio Cultural
+            Imaterial do Piauí</strong>. É o reconhecimento oficial de algo que o povo já sabia: que
+            dentro de cada garrafa mora um pedaço da nossa identidade.
+          </p>
+          <p>
+            Caetano Veloso cantou em homenagem ao amigo Torquato Neto. Poetas e cantadores já colocaram
+            seu brilho em versos. Nós, da Cajuína Dona Júlia, seguimos fazendo a nossa parte: manter
+            acesa essa tradição, uma garrafa por vez.
+          </p>
+        </div>
+
+        <!-- Citação / trecho poético em destaque -->
+        <figure class="culture-quote reveal">
+          <svg class="quote-mark" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M14 32 Q 14 22 22 18 L 22 14 Q 10 18 10 32 L 10 38 L 20 38 L 20 32 Z M32 32 Q 32 22 40 18 L 40 14 Q 28 18 28 32 L 28 38 L 38 38 L 38 32 Z"
+              fill="currentColor" />
+          </svg>
+          <blockquote>
+            Existirmos,<br />
+            <em>a que será que se destina?</em>
+          </blockquote>
+          <figcaption>— Caetano Veloso, <cite>Cajuína</cite> (1979)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         5) PRODUÇÃO — Processo artesanal, passo a passo
+         ============================================================ -->
+    <section id="producao" class="section production">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Descubra nossa produção</p>
+          <h2 class="section-title">Um processo que<br /><em>respeita o tempo.</em></h2>
+          <p class="section-intro">
+            Fazer cajuína é esperar. Esperar o fruto maduro, esperar a clarificação, esperar o ponto.
+            É da paciência que nasce o brilho.
+          </p>
+        </header>
+
+        <!-- Vídeo da produção (opcional) -->
+        <div class="production-video reveal">
+          <div class="video-frame">
+            <!-- Para usar um vídeo local, descomente e substitua o caminho:
+            <video controls poster="img/video-capa.jpg">
+              <source src="videos/producao-cajuina.mp4" type="video/mp4" />
+              Seu navegador não suporta o elemento de vídeo.
+            </video>
+            -->
+            <div class="video-placeholder">
+              <svg viewBox="0 0 80 80" aria-hidden="true">
+                <circle cx="40" cy="40" r="36" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M32 26 L56 40 L32 54 Z" fill="currentColor" />
+              </svg>
+              <p>Em breve: vídeo da nossa produção<br />
+                <small>(coloque seu arquivo em <code>videos/producao-cajuina.mp4</code>)</small>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Passos do processo -->
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-number">01</span>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48">
+                <circle cx="24" cy="30" r="12" fill="currentColor" />
+                <path d="M24 18 C 20 18, 18 12, 24 12 C 30 12, 28 18, 24 18 Z" fill="currentColor" opacity="0.6" />
+                <path d="M24 12 L 24 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Colheita</h3>
+            <p>
+              Cajus selecionados um a um, maduros no ponto, colhidos ainda frescos pela manhã.
+            </p>
+          </li>
+
+          <li class="step reveal">
+            <span class="step-number">02</span>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48">
+                <path d="M12 12 L 36 12 L 32 36 L 16 36 Z" fill="none" stroke="currentColor" stroke-width="2.5"
+                  stroke-linejoin="round" />
+                <path d="M18 20 L 30 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Extração</h3>
+            <p>
+              O suco é extraído delicadamente, preservando o aroma e os açúcares naturais do pedúnculo.
+            </p>
+          </li>
+
+          <li class="step reveal">
+            <span class="step-number">03</span>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48">
+                <circle cx="24" cy="24" r="14" fill="none" stroke="currentColor" stroke-width="2.5" />
+                <path d="M18 24 Q 24 20, 30 24 T 42 24" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M6 24 Q 12 28, 18 24" fill="none" stroke="currentColor" stroke-width="2" />
+              </svg>
+            </div>
+            <h3>Clarificação</h3>
+            <p>
+              O segredo da casa: o suco descansa até ficar cristalino. Sem aditivos, sem pressa.
+            </p>
+          </li>
+
+          <li class="step reveal">
+            <span class="step-number">04</span>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48">
+                <path d="M20 6 h8 v10 c0 4 6 8 6 14 v16 c0 2 -2 4 -4 4 h-12 c-2 0 -4 -2 -4 -4 v-16 c0 -6 6 -10 6 -14 z"
+                  fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Envase</h3>
+            <p>
+              Engarrafada manualmente e finalizada no fogo brando, que dá à cajuína seu tom dourado.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         6) PRODUTOS — Cards com imagem, nome e descrição
+         ============================================================ -->
+    <section id="produtos" class="section products">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Nossos produtos</p>
+          <h2 class="section-title section-title--light">Feitos à mão,<br /><em>feitos pra você.</em></h2>
+          <p class="section-intro">
+            A mesma receita, em versões pensadas para cada ocasião.
+          </p>
+        </header>
+
+        <div class="products-grid">
+          <!-- Produto 1 -->
+          <article class="product-card reveal">
+            <div class="product-image">
+              <!-- Substitua por: img/produto-tradicional-500.jpg -->
+              <div class="media-placeholder media-placeholder--product">
+                <svg viewBox="0 0 80 140" aria-hidden="true">
+                  <path d="M32 10 h16 v20 c0 8 10 14 10 24 v70 c0 4 -3 8 -8 8 h-20 c-5 0 -8 -4 -8 -8 v-70 c0 -10 10 -16 10 -24 z"
+                    fill="currentColor" opacity="0.85" />
+                </svg>
+              </div>
+            </div>
+            <div class="product-body">
+              <h3>Cajuína Tradicional</h3>
+              <p class="product-size">500 ml</p>
+              <p class="product-desc">
+                Nossa clássica. Clarificada, dourada e perfeita para o dia a dia.
+              </p>
+            </div>
+          </article>
+
+          <!-- Produto 2 -->
+          <article class="product-card reveal">
+            <div class="product-image">
+              <!-- Substitua por: img/produto-tradicional-1l.jpg -->
+              <div class="media-placeholder media-placeholder--product">
+                <svg viewBox="0 0 80 140" aria-hidden="true">
+                  <path d="M30 8 h20 v22 c0 9 12 16 12 26 v70 c0 4 -3 8 -8 8 h-28 c-5 0 -8 -4 -8 -8 v-70 c0 -10 12 -17 12 -26 z"
+                    fill="currentColor" opacity="0.9" />
+                </svg>
+              </div>
+            </div>
+            <div class="product-body">
+              <h3>Cajuína Tradicional</h3>
+              <p class="product-size">1 litro</p>
+              <p class="product-desc">
+                Para receber bem. A garrafa maior, que não pode faltar no almoço de domingo.
+              </p>
+            </div>
+          </article>
+
+          <!-- Produto 3 -->
+          <article class="product-card reveal product-card--featured">
+            <span class="product-badge">Edição especial</span>
+            <div class="product-image">
+              <!-- Substitua por: img/produto-premium.jpg -->
+              <div class="media-placeholder media-placeholder--product">
+                <svg viewBox="0 0 80 140" aria-hidden="true">
+                  <path d="M28 6 h24 v24 c0 10 14 18 14 28 v70 c0 4 -3 8 -8 8 h-36 c-5 0 -8 -4 -8 -8 v-70 c0 -10 14 -18 14 -28 z"
+                    fill="currentColor" opacity="0.95" />
+                </svg>
+              </div>
+            </div>
+            <div class="product-body">
+              <h3>Reserva Dona Júlia</h3>
+              <p class="product-size">Premium · 750 ml</p>
+              <p class="product-desc">
+                Nossa reserva especial, envelhecida por mais tempo. Presente à altura da tradição.
+              </p>
+            </div>
+          </article>
+
+          <!-- Produto 4 -->
+          <article class="product-card reveal">
+            <div class="product-image">
+              <!-- Substitua por: img/produto-mini.jpg -->
+              <div class="media-placeholder media-placeholder--product">
+                <svg viewBox="0 0 80 140" aria-hidden="true">
+                  <path d="M34 30 h12 v10 c0 5 8 8 8 14 v48 c0 3 -2 6 -6 6 h-16 c-4 0 -6 -3 -6 -6 v-48 c0 -6 8 -9 8 -14 z"
+                    fill="currentColor" opacity="0.85" />
+                </svg>
+              </div>
+            </div>
+            <div class="product-body">
+              <h3>Mini Cajuína</h3>
+              <p class="product-size">250 ml</p>
+              <p class="product-desc">
+                Tamanho individual, ideal para eventos, lembrancinhas e o dia corrido.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         7) GALERIA — mosaico por safra, com lightbox
+         ============================================================ -->
+    <section id="galeria" class="section gallery">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Galeria · Safras</p>
+          <h2 class="section-title">Cada safra,<br /><em>uma colheita inteira.</em></h2>
+          <p class="section-intro">
+            Anos diferentes, mesmas mãos. Veja por dentro de cada safra que passou pela nossa cozinha.
+          </p>
+        </header>
+
+        <div class="safras-tabs reveal" role="tablist" aria-label="Selecionar safra">
+          <button class="safra-tab is-active" type="button" role="tab" data-safra="2023" aria-selected="true">Safra 2023</button>
+          <button class="safra-tab" type="button" role="tab" data-safra="2024" aria-selected="false">Safra 2024</button>
+          <button class="safra-tab" type="button" role="tab" data-safra="2025" aria-selected="false">Safra 2025</button>
+        </div>
+
+        <div id="safrasMosaic" class="safras-mosaic reveal" aria-live="polite"></div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         8) CONTATO
+         ============================================================ -->
+    <section id="contato" class="section contact">
+      <div class="container contact-grid">
+        <div class="contact-intro reveal">
+          <p class="eyebrow">Entre em contato</p>
+          <h2 class="section-title section-title--light">Fale com a gente.<br /><em>A casa é sua.</em></h2>
+          <p class="section-intro">
+            Quer revender, visitar ou apenas mandar um olá? Estamos por aqui.
+          </p>
+
+          <p class="reps-title">Nossos representantes</p>
+          <ul class="contact-info">
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 2 C 6.5 2, 2 6.5, 2 12 C 2 14, 2.5 15.8, 3.3 17.3 L 2 22 L 6.8 20.7 C 8.3 21.5, 10.1 22, 12 22 C 17.5 22, 22 17.5, 22 12 C 22 6.5, 17.5 2, 12 2 Z"
+                    fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M8 10 Q 8 8, 10 8 L 10 10 L 11 12 L 13 14 L 14 14 Q 16 14, 16 16 Q 14 18, 12 17 Q 9 16, 8 13 Q 7 11, 8 10 Z"
+                    fill="currentColor" />
+                </svg>
+              </span>
+              <div>
+                <strong>Adelmo <small>· Valença do Piauí</small></strong>
+                <a href="https://wa.me/5589999781685" target="_blank" rel="noopener">(89) 99978-1685</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 2 C 6.5 2, 2 6.5, 2 12 C 2 14, 2.5 15.8, 3.3 17.3 L 2 22 L 6.8 20.7 C 8.3 21.5, 10.1 22, 12 22 C 17.5 22, 22 17.5, 22 12 C 22 6.5, 17.5 2, 12 2 Z"
+                    fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M8 10 Q 8 8, 10 8 L 10 10 L 11 12 L 13 14 L 14 14 Q 16 14, 16 16 Q 14 18, 12 17 Q 9 16, 8 13 Q 7 11, 8 10 Z"
+                    fill="currentColor" />
+                </svg>
+              </span>
+              <div>
+                <strong>Ivete <small>· Teresina</small></strong>
+                <a href="https://wa.me/5586999417686" target="_blank" rel="noopener">(86) 99941-7686</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 2 C 6.5 2, 2 6.5, 2 12 C 2 14, 2.5 15.8, 3.3 17.3 L 2 22 L 6.8 20.7 C 8.3 21.5, 10.1 22, 12 22 C 17.5 22, 22 17.5, 22 12 C 22 6.5, 17.5 2, 12 2 Z"
+                    fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M8 10 Q 8 8, 10 8 L 10 10 L 11 12 L 13 14 L 14 14 Q 16 14, 16 16 Q 14 18, 12 17 Q 9 16, 8 13 Q 7 11, 8 10 Z"
+                    fill="currentColor" />
+                </svg>
+              </span>
+              <div>
+                <strong>Maria José <small>· Teresina</small></strong>
+                <a href="https://wa.me/5586999563817" target="_blank" rel="noopener">(86) 99956-3817</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M3 7 L 12 13 L 21 7" fill="none" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+              </span>
+              <div>
+                <strong>E-mail</strong>
+                <a href="mailto:cajuinadonajulia2003@gmail.com">cajuinadonajulia2003@gmail.com</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" />
+                </svg>
+              </span>
+              <div>
+                <strong>Instagram</strong>
+                <a href="https://instagram.com/cajuinadonajulia" target="_blank"
+                  rel="noopener">@cajuinadonajulia</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Formulário simples (envia via mailto como fallback) -->
+        <form class="contact-form reveal" action="mailto:cajuinadonajulia2003@gmail.com" method="post"
+          enctype="text/plain">
+          <h3>Mande um recado</h3>
+
+          <label>
+            <span>Nome</span>
+            <input type="text" name="nome" placeholder="Seu nome" required />
+          </label>
+          <label>
+            <span>E-mail</span>
+            <input type="email" name="email" placeholder="voce@email.com" required />
+          </label>
+          <label>
+            <span>Mensagem</span>
+            <textarea name="mensagem" rows="5" placeholder="Conte pra gente..." required></textarea>
+          </label>
+
+          <button type="submit" class="btn btn-primary btn-block">Enviar mensagem</button>
+
+          <a href="https://wa.me/5589999781685" class="btn btn-whatsapp" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2 C 6.5 2, 2 6.5, 2 12 C 2 14, 2.5 15.8, 3.3 17.3 L 2 22 L 6.8 20.7 C 8.3 21.5, 10.1 22, 12 22 C 17.5 22, 22 17.5, 22 12 C 22 6.5, 17.5 2, 12 2 Z"
+                fill="currentColor" />
+              <path d="M8 10 Q 8 8, 10 8 L 10 10 L 11 12 L 13 14 L 14 14 Q 16 14, 16 16 Q 14 18, 12 17 Q 9 16, 8 13 Q 7 11, 8 10 Z"
+                fill="#fff" />
+            </svg>
+            Falar no WhatsApp
+          </a>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============================================================
+       9) RODAPÉ
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#inicio" class="nav-logo">
+          <svg class="nav-logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="38" r="20" fill="currentColor" opacity="0.9" />
+            <path d="M32 18 C 24 18, 20 10, 32 10 C 44 10, 40 18, 32 18 Z" fill="#E35B1F" />
+          </svg>
+          <span class="nav-logo-text">
+            <span class="nav-logo-name">Cajuína</span>
+            <span class="nav-logo-sub">Dona Júlia</span>
+          </span>
+        </a>
+        <p class="footer-tagline">
+          O sabor genuíno do Piauí,<br /> feito à mão desde 1978.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#marca">A Marca</a></li>
+          <li><a href="#historia">História</a></li>
+          <li><a href="#producao">Produção</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Representantes</h4>
+        <ul>
+          <li><a href="https://wa.me/5589999781685" target="_blank" rel="noopener">Adelmo · Valença (89) 99978-1685</a></li>
+          <li><a href="https://wa.me/5586999417686" target="_blank" rel="noopener">Ivete · Teresina (86) 99941-7686</a></li>
+          <li><a href="https://wa.me/5586999563817" target="_blank" rel="noopener">Maria José · Teresina (86) 99956-3817</a></li>
+          <li><a href="mailto:cajuinadonajulia2003@gmail.com">cajuinadonajulia2003@gmail.com</a></li>
+          <li><a href="https://instagram.com/cajuinadonajulia" target="_blank" rel="noopener">@cajuinadonajulia</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Onde estamos</h4>
+        <p>
+          Valença do Piauí · Teresina<br />
+          Piauí — Brasil
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Cajuína Dona Júlia · Todos os direitos reservados.</p>
+      <p class="footer-made">Feito com <span aria-hidden="true">♥</span> no sertão do Piauí.</p>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       LIGHTBOX (visualizador de imagem da galeria)
+       ============================================================ -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-hidden="true" aria-label="Visualizador de imagem">
+    <button class="lightbox-btn lightbox-close" type="button" aria-label="Fechar">×</button>
+    <button class="lightbox-btn lightbox-prev" type="button" aria-label="Imagem anterior">‹</button>
+    <button class="lightbox-btn lightbox-next" type="button" aria-label="Próxima imagem">›</button>
+    <figure class="lightbox-stage">
+      <img class="lightbox-img" alt="" />
+      <figcaption class="lightbox-caption" aria-live="polite"></figcaption>
+    </figure>
+  </div>
+
+  <!-- ===== JavaScript principal ===== -->
+  <script src="js/script.js"></script>
+</body>
+</html>
